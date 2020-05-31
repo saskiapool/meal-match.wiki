@@ -1,6 +1,6 @@
-##Assignments:
+## Assignments:
 
-####Markup language
+#### Markup language
 Markup language is plain text with some symbols added, computers can easily read markup language. 
 
 **Meaning of the symbols:
