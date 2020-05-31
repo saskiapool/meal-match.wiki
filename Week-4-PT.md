@@ -35,3 +35,7 @@ The feature **should** send the user straight to their own banking app (after th
 The user can choose to pay for the diner or to split the bill (**must**).
 
 The feature **could** have a function where the persons can rate their date.
+
+#### Eslint and Extensions research
+
+To see my handed in issue of Eslit and extensions research, [click here](https://github.com/cmda-bt/pt-course-19-20/issues/233)
