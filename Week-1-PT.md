@@ -26,6 +26,10 @@ There are a few files you never want to commit to your repo, use:
 
 ## Homework
 
+#### Github Octocat
+
+I followed the [introduction to github](https://lab.github.com/) to learn some more about how to use Github. After that I followed [Git-It Desktop app](https://github.com/jlord/git-it-electron) exercises to learn something more about how to use Git and my terminal. I really liked those exercises, because now I finally understand why we use Github and git/terminal together. That is because with Github you can work together with other peoples computer on the same project (just like we are going to do on the last weeks of project tech) without the need of having all the same files stacked on your computer. With git and the terminal you can easily commit files you made for the project into your repository. 
+
 #### Research and some ideas 
 To take a look at my research that I did on already existing dating sites/apps and to see some ideas I came up with for my own dating site/app, [click here](https://drive.google.com/file/d/1Wyv_Of1toB0de_RrtCJygAfQBL7t5r8_/view?usp=sharing) _p.s.: this document is written in Dutch._
 
