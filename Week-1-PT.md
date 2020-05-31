@@ -6,8 +6,8 @@ Markup language is plain text with some symbols added, computers can easily read
 ** Meaning of the symbols:
 `_ = italic`
 `** = bold`
-`# = header 1
-## = header 2 etc..`
+`#= header 1
+##= header 2 etc..`
 `[alt text](link) = inline link`
 `[alt text][var link]
 
