@@ -9,9 +9,7 @@ Markup language is plain text with some symbols added, computers can easily read
 `#= header 1
 ##= header 2 etc..`
 `[alt text](link) = inline link`
-`[alt text][var link]
-
-[var link]: add link = reference link`
+`[alt text][var link][var link]: add link = reference link`
 
 `! = before a inline or reference link to add image`
 `> = blockquotes`
