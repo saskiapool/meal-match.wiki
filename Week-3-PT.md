@@ -14,8 +14,8 @@ There exist some deep link creator, but you will probably be done with those soo
 
 However, there is a universal link solution. You can do this by using a JSON file. Sadly this way only works for safari and google chrome. 
 
-Huang, Z. (2020, 12 mei). A complete guide to mobile app deep linking | Adjust. Geraadpleegd op 31 mei 2020, van https://www.adjust.com/blog/dive-into-deeplinking/ 
-
 Deep links look like this: `appname://path/to/location`.  There is a guide on how to enable universal links on IOS. To see this guide [click here](https://developer.apple.com/documentation/uikit/inter-process_communication/allowing_apps_and_websites_to_link_to_your_content/enabling_universal_links)
 
+
+Huang, Z. (2020, 12 mei). A complete guide to mobile app deep linking | Adjust. Geraadpleegd op 31 mei 2020, van https://www.adjust.com/blog/dive-into-deeplinking/   
 Patel, N. (2020, 23 januari). The Definitive Guide to Mobile Deep Linking. Geraadpleegd op 31 mei 2020, van https://neilpatel.com/blog/mobile-deep-linking/
