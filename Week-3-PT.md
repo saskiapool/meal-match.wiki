@@ -24,6 +24,10 @@ To use packages you need to use npm, node package manager. You also need to inst
 
 C. (z.d.). Cmda-bt/be-course-19-20. Geraadpleegd op 30 mei 2020, van https://github.com/cmda-bt/be-course-19-20/blob/master/week-1.md
 
+##### Template engines
+
+A template engine manages that you can write static files, that you can use in your application. A template engine I tried out was pug. Pug is a template engine in which you can write static javascript. It looks a lot like HTML, but works like javascript. 
+
 ##### Deep linking
 
 **How does deep linking between apps work?**  
