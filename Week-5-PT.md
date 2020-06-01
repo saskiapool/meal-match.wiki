@@ -38,8 +38,10 @@ Github. (2017, 30 november). Understanding the GitHub flow · GitHub Guides. Ger
 Team, T. G. T. (2020, 28 februari). Managing merge conflicts. Geraadpleegd op 1 juni 2020, van https://lab.github.com/githubtraining/managing-merge-conflicts
 
 
-
 #### Community
+
+**Done** 
+This assignment was less helpful for me. At this moment I do not see why I would need this, but maybe later in the project it would be helpful. But I did like the assignment, I'm getting better and better at using Github.
 
 ## Homework
 
