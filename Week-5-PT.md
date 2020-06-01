@@ -20,6 +20,25 @@ Github. (2017, 30 november). Understanding the GitHub flow · GitHub Guides. Ger
 
 #### Conflicts
 
+>"Merge conflicts occurs when changes are made to the same part of the same file on two different branches. You usually find out about conflicts in a pull request." 
+
+**Resolving conflicts:**
+1. Click **resolve conflicts**
+2. The section between `<<<<<<< filename` and `>>>>>>> master` is the section where the conflict is at.
+3. Remove all the content below `=======` and above `>>>>>>> master`.
+4. Remove the conflict lines.
+5. Click **mark as resolved**
+6. Click **commit changes**
+
+**Merge pull request**
+1. Click **merge pull request**
+2. Click **confirm merge**
+3. Click **delete branch**
+
+Team, T. G. T. (2020, 28 februari). Managing merge conflicts. Geraadpleegd op 1 juni 2020, van https://lab.github.com/githubtraining/managing-merge-conflicts
+
+
+
 #### Community
 
 ## Homework
