@@ -35,3 +35,6 @@ To take a look at my research that I did on already existing dating sites/apps a
 
 #### Styleguide
 To take a look at my style guide, [click here](https://drive.google.com/file/d/14o4Oisq-OyQS-wxTxCuhdgHDeVR_WBpG/view?usp=sharing)
+
+#### Inspiration
+I made a Pinterest directory with some inspiration for my dating app. To look at the directory, [click here!](https://nl.pinterest.com/poolsaskia/project-tech-inspiratie/)
