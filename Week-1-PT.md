@@ -69,7 +69,7 @@ Met het gebruik van tinder kun je mensen naar links of rechts swipen door te zie
 -	(4) Gebaseerd op favoriete serie of film. Je gaat dan via deze app op de eerste app deze film of serie samen kijken (op een afstandje, vanuit je eigen huis) en kunt tegelijkertijd met elkaar kletsen via een live webcam. 
 -	(5) Gebaseerd op sport 
 
-Job story’s passend bij mijn ideeën:
+**Job story’s passend bij mijn ideeën:**
 
 (1)	Wanneer ik de liefde wil vinden, wil ik gematched worden op restaurant smaak, zodat ik met mijn toekomstige vriend/vriendin uit eten kan.
 
