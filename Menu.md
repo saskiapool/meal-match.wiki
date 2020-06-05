@@ -1,0 +1,11 @@
+## Project tech
+
+* 
+
+## Frontend
+
+* 
+
+## Backend
+
+* 
