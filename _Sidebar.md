@@ -18,6 +18,7 @@
 #### Week 4
 * [Linting](https://github.com/saskiapool/meal-match/wiki/Linting)
 * [Eslint and extensions](https://github.com/saskiapool/meal-match/wiki/Eslint-and-extensions)
+* [requirements list and moscow](https://github.com/saskiapool/meal-match/wiki/Requirements-list-and-moscow)
 
 
 ## Frontend
