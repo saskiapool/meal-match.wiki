@@ -1,6 +1,4 @@
-## Homework
-
-### Technical research
+## Technical research
 
 ##### Editors
 
