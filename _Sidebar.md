@@ -12,6 +12,9 @@
 * [Static site (HTML + CSS)](https://github.com/saskiapool/meal-match/wiki/Static-site-(HTML---CSS))
 * [Wire frames + flow](https://github.com/saskiapool/meal-match/wiki/Wire-frames---flow)
 
+#### Week 3
+* [Technical research](https://github.com/saskiapool/meal-match/wiki/Technical-research)
+
 ## Frontend
 
 * 
