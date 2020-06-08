@@ -1,4 +1,4 @@
-# Research and some ideas 
+# Benchmark 
 To take a look at my research that I did on already existing dating sites/apps and to see some ideas I came up with for my own dating site/app, look down here: 
  _p.s.: this document is written in Dutch._
 
@@ -28,28 +28,6 @@ Je kunt hier mensen zien die je op straat tegen bent gekomen, maar misschien wel
 
 **Tinder** - [URL](https://tinder.com/)
 Met het gebruik van tinder kun je mensen naar links of rechts swipen door te zien wat je van het uiterlijk en de biografie van diegene vind. Als je naar links swiped dislike je iemand, naar rechts swipen is een like. Je hebt een match met iemand als jij zelf en hij/zij jou ook terug heeft geliked. Als je een match met iemand hebt, kun je onbeperkt chatten met je match. Je kunt tinder gratis gebruiken, maar door geld te betalen kun je wel gebruik maken van meer extra’s, zoals zien wie jou hebben geliked. 
-
-**Ideeen dating site:**
-
--	(1) Gebaseerd op favoriete restaurant, waar je dan op je eerste date naar toe gaat 
--	(2) Algemene quiz waarop mensen worden gematched op de antwoorden die ze geven
--	(3) Gebaseerd op lieveling kleur, die de sfeer van een persoon weergeeft
--	(4) Gebaseerd op favoriete serie of film. Je gaat dan via deze app op de eerste app deze film of serie samen kijken (op een afstandje, vanuit je eigen huis) en kunt tegelijkertijd met elkaar kletsen via een live webcam. 
--	(5) Gebaseerd op sport 
-
-**Job story’s passend bij mijn ideeën:**
-
-(1)	Wanneer ik de liefde wil vinden, wil ik gematched worden op restaurant smaak, zodat ik met mijn toekomstige vriend/vriendin uit eten kan.
-
-(2)	Wanneer ik de liefde wil vinden, wil ik gematched worden op gelijke interesses, zodat ik samen met mijn toekomstige vriend/vriendin dezelfde activiteiten kunnen doen.
-
-(3)	Wanneer ik de liefde wil vinden, wil ik graag in dezelfde levensfase (sfeer) zijn als degene waarmee ik gematched word, zodat we goed kunnen levellen op verschillende levels.
-
-(4)	Wanneer ik de liefde wil vinden, wil ik graag gematched worden op basis van mijn favoriete films of series, zodat we op de eerste date samen naar die film of serie kunnen kijken
-
-(5)	Wanneer ik de liefde wil vinden, wil ik graag gematched worden op basis van sport, zodat wij samen een eventuele sportieve relatie kunnen krijgen.
-
-Uiteindelijk wil ik kiezen voor idee 1, favoriete restaurant.
 
 **Bronnen:**
 
