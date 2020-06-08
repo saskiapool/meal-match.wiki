@@ -16,8 +16,9 @@
 * [Technical research](https://github.com/saskiapool/meal-match/wiki/Technical-research)
 
 #### Week 4
+* [Linting](https://github.com/saskiapool/meal-match/wiki/Linting)
 * [Eslint and extensions](https://github.com/saskiapool/meal-match/wiki/Eslint-and-extensions)
-*
+
 
 ## Frontend
 
