@@ -10,6 +10,7 @@
 #### Week 2
 * [Job story](https://github.com/saskiapool/meal-match/wiki/Job-Story)
 * [Static site (HTML + CSS)](https://github.com/saskiapool/meal-match/wiki/Static-site-(HTML---CSS))
+* [Wire frames + flow](https://github.com/saskiapool/meal-match/wiki/Wire-frames---flow)
 
 ## Frontend
 
