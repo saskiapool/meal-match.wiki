@@ -6,6 +6,7 @@
 * [Benchmark](https://github.com/saskiapool/meal-match/wiki/Benchmark)
 * [Ideas](https://github.com/saskiapool/meal-match/wiki/Ideas)
 * [Styleguide](https://github.com/saskiapool/meal-match/wiki/Styleguide)
+* [(extra) inspiration](https://github.com/saskiapool/meal-match/wiki/Pinterest-inspiration)
 
 #### Week 2
 * [Job story](https://github.com/saskiapool/meal-match/wiki/Job-Story)
