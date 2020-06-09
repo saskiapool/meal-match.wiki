@@ -1,6 +1,6 @@
 ## Assignment `byTagName`
 
-``function byTagName (node, tagName){`
+`function byTagName (node, tagName){`
     `let found = [];`
     `tagName = tagName.toUppercase();`
  
@@ -18,4 +18,4 @@
    `validate(node);`
    `return found;`
    `}`
-`console.log (byTagName(document.body, 'span'));``
+`console.log (byTagName(document.body, 'span'));`
