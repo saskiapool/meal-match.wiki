@@ -27,6 +27,7 @@
 * [👾 Elements by tag name](https://github.com/saskiapool/meal-match/wiki/Elemtents-by-tag-name)
 * [📚 Eloquent javascript chapters](https://github.com/saskiapool/meal-match/wiki/Eloquent-javascript-chapters)
 * [📯 Research looping & higher order functions](https://github.com/saskiapool/meal-match/wiki/Research-looping-&-higher-order-functions)
+* [🌍 Research hoisting & closures](https://github.com/saskiapool/meal-match/wiki/Research-hoisting-&-closures)
 
 ## Backend
 
