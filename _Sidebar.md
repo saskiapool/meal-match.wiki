@@ -25,6 +25,7 @@
 ## Frontend
 
 * [👾 Elements by tag name](https://github.com/saskiapool/meal-match/wiki/Elemtents-by-tag-name)
+* [🐭 Mouse trail assignment](https://github.com/saskiapool/meal-match/wiki/Mouse-trail-assignments)
 * [📚 Eloquent javascript chapters](https://github.com/saskiapool/meal-match/wiki/Eloquent-javascript-chapters)
 * [📯 Research looping & higher order functions](https://github.com/saskiapool/meal-match/wiki/Research-looping-&-higher-order-functions)
 * [🌍 Research hoisting & closures](https://github.com/saskiapool/meal-match/wiki/Research-hoisting-&-closures)
