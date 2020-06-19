@@ -1,3 +1,36 @@
+## Chapter 11
+
+**Processor** = part of the computer that carries all the steps, that makes up our programs.
+
+**Synchronous programming** = things happen one at a time.
+
+**Asynchronous programming** = multiple things happen at the samen time.
+
+#### Patterns to deal with asynchronous events:
+
+**Callbacks:**
+You make one function with parameters (x,y). You can callback those functions with; for example: 
+
+```const mom = functionName;
+mom(5,10)```
+
+You can basically make a function, which you reference in another function.
+
+**Promises:**
+3 states:
+1. pending (default state)
+2. fulfilled (when your promise is ready)
+3. rejected (when something goes wrong)
+
+A promise has 1 argument with 2 arguments (callbacks)
+
+**Async-await**
+
+If you work with this you can 'try, catch'. 
+
+try: consts
+catch: errors
+
 ## Chapter 13
 
 HTTP = HyperText Transfer Protocol
