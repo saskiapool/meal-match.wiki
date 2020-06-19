@@ -11,8 +11,7 @@
 **Callbacks:**
 You make one function with parameters (x,y). You can callback those functions with; for example: 
 
-```const mom = functionName;
-mom(5,10)```
+```const mom = functionName; mom(5,10)```
 
 You can basically make a function, which you reference in another function.
 
